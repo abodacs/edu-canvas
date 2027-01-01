@@ -379,7 +379,7 @@ jobs:
       # a store. setup-node's post step fails the job when the cache path it
       # was given does not exist, which a lockfile change triggers.
       - name: Set up Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: 26
 
@@ -560,7 +560,7 @@ jobs:
           fetch-depth: 0
 
       - name: Set up Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: 26
 
@@ -602,7 +602,7 @@ jobs:
 
       - name: Setup Node.js
         if: steps.credentials.outputs.available == 'true'
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: "26"
 
